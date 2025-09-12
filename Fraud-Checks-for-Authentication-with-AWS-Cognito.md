@@ -1,0 +1,1 @@
+This Page is dedicated to any documentation for the authentication checks being implemented using AWS Cognito. 
