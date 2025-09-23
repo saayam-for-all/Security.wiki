@@ -29,10 +29,11 @@ Before you assign yourself a task to work on. Please go through Saayam's mission
 * Browse the [Security Open Issues](https://github.com/saayam-for-all/Security/issues)
  to find tasks you can contribute to.
 * Look for tasks tagged **“Good First Issue"**, these are beginner-friendly and designed to help you ramp up quickly.
+* if you identify a gap or a new area for improvement, propose it as a task. Your ideas help shape the team’s growth!
 
 # 🤝 Collaborate and Contribute
 
-* 🔎 Stay curious : problem-solving is at the heart of security. Collaboration and idea-sharing will expose you to different ways of tackling challenges.
+* 🔎 Stay curious: problem-solving is at the heart of security. Collaboration and idea-sharing will expose you to different ways of tackling challenges.
 * If you’d like to work on a task with others, connect with the team and dive in together.
 * Once a task is assigned, update the team and project managers so progress can be tracked easily.
 * If you get stuck, don’t hesitate to reach out. Challenges are great opportunities for discussion and learning.
