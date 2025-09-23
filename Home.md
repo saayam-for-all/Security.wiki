@@ -37,6 +37,7 @@ Before you assign yourself a task to work on. Please go through Saayam's mission
 * If you’d like to work on a task with others, connect with the team and dive in together.
 * Once a task is assigned, update the team and project managers so progress can be tracked easily.
 * If you get stuck, don’t hesitate to reach out. Challenges are great opportunities for discussion and learning.
+* Reach out to the project managers or the security lead if you have any questions or issues at your end. We will be glad to help.
 
 | Role | Name | 
 |----------|----------|
