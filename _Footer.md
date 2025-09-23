@@ -3,7 +3,7 @@ Welcome to the Security Team at Saayam for All.
 
 This wiki is your central resource for 
 * 📜 Security policies
-* ⚙️ Standard procedures and playbooks
+* ⚙️ Standard procedures 
 * 🔎 Insights from security & vulnerability assessments
 * 🛡️ Understanding and improving our overall security posture
 
