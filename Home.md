@@ -39,7 +39,7 @@ Before you assign yourself a task to work on. Please go through Saayam's mission
 * If you get stuck, don’t hesitate to reach out. Challenges are great opportunities for discussion and learning.
 * Reach out to the project managers or the security lead if you have any questions or issues at your end. We will be glad to help.
 
-| Role | Name | 
+| Leads | Name | 
 |----------|----------|
 | Project Manager     | Amrapali Milind Waghmare  | 
 | Project Manager   |  Sai Karan Reddy Maddula    | 
