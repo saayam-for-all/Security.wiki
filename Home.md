@@ -38,3 +38,9 @@ Before you assign yourself a task to work on. Please go through Saayam's mission
 * Once a task is assigned, update the team and project managers so progress can be tracked easily.
 * If you get stuck, don’t hesitate to reach out. Challenges are great opportunities for discussion and learning.
 
+| Role | Name | 
+|----------|----------|
+| Project Manager     | Amrapali Milind Waghmare  | 
+| Project Manager   |  Sai Karan Reddy Maddula    | 
+| Project Manager   | Vedant Bhatambrekar |
+
