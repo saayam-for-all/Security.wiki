@@ -69,6 +69,6 @@ In this final phase, the VerifyAuthChallengeResponse Lambda validates the userâ€
 
 * **Logging**: Using Cognito Advanced Security and CloudWatch, every phase can be logged for auditing and future analysis.
 
-* **Cost Efficiency**: Advanced security features cost $0.015 per MAU, making enhanced protection affordable.
+* **Cost Efficiency**: Advanced security features cost $0.015 per MAU, ensuring the process is not cost intensive.
 
-* High-risk users may encounter additional MFA prompts or informative failure messages, balancing security with usability.
+* High-risk users may encounter additional MFA prompts or informative failure messages. 
