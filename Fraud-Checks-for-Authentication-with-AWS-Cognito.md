@@ -1,5 +1,5 @@
 # Objective
-The goal of this implementation is to enhance the security of all user logins, including social and federated logins such as Google or Amazon—by detecting suspicious activity and mitigating risk in real time. The aim of this project is to: 
+The goal of this implementation is to enhance the security of all user logins, including social and federated logins such as Google or Amazon, by detecting suspicious activity and mitigating risk in real time. The aim of this project is to: 
 
 * Identify unusual behavior.
 * Block or challenge high-risk login attempts before issuing JWT tokens.
