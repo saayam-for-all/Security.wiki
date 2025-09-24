@@ -74,26 +74,24 @@ In this final phase, the VerifyAuthChallengeResponse Lambda validates the user�
 * High-risk users may encounter additional MFA prompts or informative failure messages. 
 
 ```mermaid
-
 flowchart TD
-    A[User Login Attempt] --> B{Pre-Authentication / Login Initiation}
+    A[User Login Attempt] --> B{Pre-Authentication}
     
-    B --> C[Retrieve contextData: IP, Geo, Device, Risk Signals]
-    C --> D[Run Initial Fraud Checks: Impossible Travel, TOR/VPN, Compromised Credentials]
+    B --> C[Retrieve Context Data]
+    C --> D[Run Fraud Checks]
     
     D --> E{Fraud Detected?}
-    E -->|Yes| F[Block Login → event.response.issueTokens=false, failAuthentication=true]
-    E -->|No| G[Proceed to Challenge Generation]
+    E -->|Yes| F[Block Login]
+    E -->|No| G[Proceed to Challenge]
     
     G --> H{High-Risk User?}
-    H -->|Yes| I[Trigger MFA/TOTP Challenge → CreateAuthChallenge Lambda]
-    H -->|No| J[Allow Login → Issue JWT Tokens]
+    H -->|Yes| I[Trigger MFA Challenge]
+    H -->|No| J[Allow Login]
     
-    I --> K[User Responds to Challenge → VerifyAuthChallengeResponse Lambda]
+    I --> K[User Responds to Challenge]
     K --> L{Challenge Success?}
     L -->|Yes| J
     L -->|No| F
-
-    F --> M[Log Event for Audit & Security Analytics]
+    F --> M[Log Event]
     J --> M
-'''
+```
