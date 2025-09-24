@@ -15,7 +15,7 @@ Based on this information, the system can make programmatic decisions to approve
 
 ## Phase 1: Pre-Authentication / Login Initiation
 
-During this phase, the **DefineAuthChallenge** and **CreateAuthChallenge **Lambdas are triggered to determine the authentication path for each login attempt.
+During this phase, the **DefineAuthChallenge** and **CreateAuthChallenge** Lambdas are triggered to determine the authentication path for each login attempt.
 
 ### Key actions:
 
