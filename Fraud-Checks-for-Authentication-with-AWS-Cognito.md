@@ -73,25 +73,4 @@ In this final phase, the VerifyAuthChallengeResponse Lambda validates the userâ€
 
 * High-risk users may encounter additional MFA prompts or informative failure messages. 
 
-```mermaid
-flowchart TD
-    A[User Login Attempt] --> B{Pre-Authentication}
-    
-    B --> C[Retrieve Context Data]
-    C --> D[Run Fraud Checks]
-    
-    D --> E{Fraud Detected?}
-    E -->|Yes| F[Block Login]
-    E -->|No| G[Proceed to Challenge]
-    
-    G --> H{High-Risk User?}
-    H -->|Yes| I[Trigger MFA Challenge]
-    H -->|No| J[Allow Login]
-    
-    I --> K[User Responds to Challenge]
-    K --> L{Challenge Success?}
-    L -->|Yes| J
-    L -->|No| F
-    F --> M[Log Event]
-    J --> M
-```
+<img width="1024" height="1536" alt="Fraud_check_flow_diagram" src="https://github.com/user-attachments/assets/be0e6e8b-c1fe-453e-bc86-5a0270ecf664" />
