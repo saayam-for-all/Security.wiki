@@ -83,6 +83,10 @@ graph TD;
 
 This approach is considered secure and acceptable given current constraints. Migration to AWS SSO and RDS IAM Authentication may be evaluated in the future in a QA environment.
 
+# **Potential Future Improvements/Features**
+
+* Integrating an audit/monitoring flow with CloudTrail and CloudWatch is an important step going forward and must be implemented when migrated to QA.
+* RDS IAM Auth has to replace static passwords to move to a more secure environment.
 
 
 
