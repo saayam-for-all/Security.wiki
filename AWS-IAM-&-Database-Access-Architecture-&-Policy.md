@@ -70,6 +70,18 @@ graph TD;
     **SSM-Parameter-Store**-->**Database**; 
 ```
 
+# **Risk Management Controls**
+
+| Credential | Risk Control |
+| --------------- | --------------- | 
+| DB Static Password | Rotated every 90 days |
+| DB Static Password | Encrypted at Rest in SSM Parameter store |
+| IAM Access Keys |  Rotated every 90 days |
+| External Tool Access | Short lived credentials |
+
+# **Risk Acceptance**
+
+This approach is considered secure and acceptable given current constraints. Migration to AWS SSO and RDS IAM Authentication may be evaluated in the future in a QA environment.
 
 
 
