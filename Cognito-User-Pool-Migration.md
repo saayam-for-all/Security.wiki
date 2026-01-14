@@ -64,7 +64,7 @@ Cognito supports `AliasAttributes`, which act as an optional attribute that it c
 `AliasAttributes`. This will ensure that social and traditional sign-ups/logins work without any issues.
 
 It is worth noting that `UsernameAttributes`, when left empty ([]), will require a unique username for each user, which is a limitation of this approach. 
-This means that the application should have a username field or a backend process which generates a username for each user.
+This means that the application should have a username field or a backend process that generates a username for each user.
 
 ## Configuration Changes
 
@@ -94,7 +94,26 @@ This means that the application should have a username field or a backend proces
 
 **All user attributes become optional, allowing social login to succeed.**
 
+# Code Changes Required
 
+## **Change 1: Sign-Up Flow: Direct Registration Auth Flow**
 
-## 
+With the new configuration, Cognito requires a `username` field, but our sign-up form doesn't collect usernames.
 
+**Current attributes in the sign-up form:**
+```
+- First Name
+- Last Name  
+- Email
+- Password
+```
+
+### **Workaround to avoid frontend changes**
+Another workaround to avoid making any frontend changes is to create a backend process to create a username using `UUIDv4` or any combination of user identity attributes. `This is only for sign-ups through web-apps and will not be required for social flows, as each IdP creates a unique user ID and Cognito auto-generates a username from the IDP's user ID`
+
+## **Login Flow & Social Login **
+
+No changes are required in the login. flows as :
+
+* Login flow remains the same because we're using email as an alias.
+* Social login continues to work the same way without `phone_number` or `email`.
