@@ -72,7 +72,7 @@ Cognito supports `AliasAttributes`, which act as an optional attribute that it c
 `AliasAttributes`. This will ensure that social and traditional sign-ups/logins work without any issues.
 
 It is worth noting that `UsernameAttributes`, when left empty ([]), will require a unique username for each user, which is a limitation of this approach. 
-This means that the application should have a username field or a backend process that generates a username for each user.
+`This means that the application should have a username field or a backend process that generates a username for each user.`
 
 ## Configuration Changes
 
