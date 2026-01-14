@@ -111,9 +111,9 @@ With the new configuration, Cognito requires a `username` field, but our sign-up
 ### **Workaround to avoid frontend changes**
 Another workaround to avoid making any frontend changes is to create a backend process to create a username using `UUIDv4` or any combination of user identity attributes. `This is only for sign-ups through web-apps and will not be required for social flows, as each IdP creates a unique user ID and Cognito auto-generates a username from the IDP's user ID`
 
-## **Login Flow & Social Login **
+## **Login Flow and Social Login**
 
-No changes are required in the login. flows as :
+We don't need to make any changes to the login flows:
 
 * Login flow remains the same because we're using email as an alias.
 * Social login continues to work the same way without `phone_number` or `email`.
