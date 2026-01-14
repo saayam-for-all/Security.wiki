@@ -2,6 +2,12 @@
 
 This wiki page is regarding the migration of our current Cognito User Pool to a new one to fix critical issues with social login (Google/Facebook) authentication.
 
+[saayam_dev_user-pool-config.json](https://github.com/user-attachments/files/24625387/saayam_dev_user-pool-config.json)
+
+[saayam_test_webapp_config.json](https://github.com/user-attachments/files/24625390/saayam_test_webapp_config.json)
+
+
+
 # **Current Issue**
 
 Social login (Google/Facebook) fails with the following error:
