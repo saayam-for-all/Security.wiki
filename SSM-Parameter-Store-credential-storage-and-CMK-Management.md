@@ -12,7 +12,7 @@ The steps required to efficiently create/manage CMKs and use them to secure DB S
 
 * Create a CMK with a baseline key policy
 * Define the intended usage 
-* IAM Authorization—create roles with permissions to access parameters with decryption. 
+* IAM Authorization: create roles with permissions to access parameters with decryption. 
 
 
 ## **CMK Creation:**
