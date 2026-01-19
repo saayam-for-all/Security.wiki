@@ -54,6 +54,7 @@ The current Key created above with the JSON policy allows least-privilege and on
 * `Environment: <env>`
 * `Blast radius: <env> secrets unavailable if key disabled`
 
+
 ## Migrate Secrets to the Parameter Store.
 
 `aws ssm put-parameter   --name "/<env>/saayam/db/<region>/<DB_Group>"     --value '{
@@ -78,8 +79,11 @@ The current Key created above with the JSON policy allows least-privilege and on
 <img width="2027" height="67" alt="image" src="https://github.com/user-attachments/assets/5c88728b-5686-49da-a1a8-4eb804eb77b1" />
 
 
+## Modify/Create Roles to allow Parameter reads and decryption
 
-
+Once the DB credentials are migrated and after parameter creation, update the below policy with respect to the parameter and KMS key ID `(use the full ARN for the key ID, do not use Alias)`. Once updated, either create a new policy/role or update existing policies to accommodate the permissions.
+ 
+[IAM_Policy.txt](https://github.com/user-attachments/files/24724261/IAM_Policy.txt)
 
 
 
