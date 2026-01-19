@@ -69,7 +69,7 @@ The current Key created above with the JSON policy allows least-privilege and on
 
 ### Values to update: 
 
-*  `--name: env-dev/QA/prod, i.e., a hierarchical naming system should be followed for better readability and usage. `
+*  `--name: env-dev/QA/prod, i.e., a hierarchical naming system should be followed for better readability and usage. For Microservices: use admin/user like {/dev/saayam/db/Virginia/Volunteer/user} `
 * `region—Virginia/Ireland.` 
 * `DB_Group—name of the team/Group, i.e., Master, Volunteer, etc.`
 * `--key-id: alias/<key-alias>`
