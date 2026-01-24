@@ -32,7 +32,7 @@ Weekly Security Meeting
 The team has been structured into three primary phases to streamline security controls and ownership.
 
 | Phase | Owners |
-| :--- | :--- | :--- |
+| :--- | :--- |
 | **Phase 1** | Bharat, Rohit |
 | **Phase 2** | Rajas, Salman |
 | **Phase 3** | Uzair, Krishna |
