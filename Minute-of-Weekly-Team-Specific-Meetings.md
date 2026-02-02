@@ -92,16 +92,6 @@ Make QA a structured, secure environment where every team member takes ownership
 
 ---
 
-## ✅ Action Items
-
-| Action | Owner |
-|--------|--------|
-| Connect with Aishwarya regarding RDS access and security configuration | Rajas |
-| Complete CloudWatch setup | Uzair |
-| Continue Meta account testing with new account | Bharat |
-| Work on alternate tasks until QA environment is available | Rohit |
-| Define QA security design framework and ownership model | Krishna / Amrapali |
-| Explore GenAI security alignment with GenAI PM | Krishna |
 
 </details>
 
@@ -180,5 +170,60 @@ Discussion focused on current task progress, cloud security configurations, and 
 
 ---
 
+
+</details>
+
+
+<details>
+<summary><strong>Meeting – 01/30/2026</strong></summary>
+
+### 📅 Date
+January 30, 2026  
+
+### 🎯 Meeting Leads
+- **Project Manager:** Amrapali Milind Waghmare  
+- **Program Manager:** Krishna Madabushi  
+
+### 🧩 Meeting Type
+Weekly Security Meeting  
+
+### 👥 Attendees
+- Krishna Madabushi  
+- Salman Wajid  
+- Bharat Gurbaxani  
+- Vedant Bhatambrekar  
+- Amrapali Milind Waghmare  
+
+---
+
+## 1️⃣ Meeting Overview
+Discussion focused on task progress, test runs, documentation approvals, production app setup, and group management for the DevSecOps and security team.
+
+---
+
+## 2️⃣ Task Progress
+
+### 🧑‍💻 Salman – Credentials
+- Waiting for credentials to proceed with assigned tasks.
+
+---
+
+### 🧪 Bharat – Test Runs & Documentation
+- Test run was successful.  
+- Informed **Rao** and is now waiting on documentation approval.  
+- Production app link has been set up.
+
+---
+
+### 📌 Issue Progress
+- **Issue 27** progress is expected to be completed and closed by next week.
+
+---
+
+### 👥 Team Management (Project Manager – Amrapali)
+- Removed inactive members from the group.  
+- Only members who are active in **DevSecOps and Security** were kept.
+
+---
 
 </details>
