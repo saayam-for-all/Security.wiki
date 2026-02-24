@@ -230,10 +230,10 @@ Discussion focused on task progress, test runs, documentation approvals, product
 
 
 <details>
-<summary><strong>Meeting – February 20, 2026</strong></summary>
+<summary><strong>Meeting – 02/20/2026</strong></summary>
 
 ### 📅 Date
-January 23, 2026  
+February 20, 2026  
 
 ### 🎯 Meeting Leads
 - **Project Managers:** Amrapali Milind Waghmare, Vedant Bhatambrekar 
