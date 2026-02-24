@@ -230,7 +230,7 @@ Discussion focused on task progress, test runs, documentation approvals, product
 
 
 <details>
-<summary><strong>Meeting – February 6, 2026</strong></summary>
+<summary><strong>Meeting – 02/06/2026</strong></summary>
 
 ### 📅 Date
 February 6, 2026  
