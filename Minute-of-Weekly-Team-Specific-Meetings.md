@@ -181,7 +181,7 @@ Discussion focused on current task progress, cloud security configurations, and 
 January 30, 2026  
 
 ### 🎯 Meeting Leads
-- **Project Manager:** Amrapali Milind Waghmare  
+- **Project Manager:** Amrapali Milind Waghmare, Vedant Bhatambrekar 
 - **Program Manager:** Krishna Madabushi  
 
 ### 🧩 Meeting Type
@@ -226,4 +226,71 @@ Discussion focused on task progress, test runs, documentation approvals, product
 
 ---
 
+</details>
+
+
+<details>
+<summary><strong>📅 Security Meeting – February 20, 2026</strong></summary>
+
+### 🎯 Meeting Leads
+- **Project Managers:** Amrapali Milind Waghmare, Vedant Bhatambrekar 
+- **Program Manager:** Krishna Madabushi  
+
+### 🧩 Meeting Type
+Weekly Security Meeting  
+
+### 👥 Attendees
+- Krishna Madabushi  
+- Salman Wajid  
+- Vedant Bhatambrekar  
+- Amrapali Milind Waghmare  
+
+---
+
+## 🎯 Discussion Topics
+- Software & Asset Management
+- IAM Roles & EC2 Testing
+- Lambda Visibility & Blockers
+- DevSecOps Coordination
+- Issue Status Updates
+
+---
+
+## 👥 Updates
+
+### 🧑‍💻 Salman – EC2, IAM & Lambda
+
+- EC2 instance testing is in progress.
+- Confirmed EC2 instance is **not public-facing**.
+- Blocker identified related to **IAM role configuration**.
+- Coordination required with **DevSecOps team** to resolve IAM issue.
+- Lambda requires proper visibility setup.
+- Krishna assisted regarding Lambda access/visibility.
+- API call script support provided by Salman.
+- Lambda task currently facing a blocker.
+
+### 🧪 SonarQube Update
+
+- As per Rao, no need to focus on **SonarQube testing** for now.
+- Update on related work will be shared later this week.
+
+---
+
+## 📌 Issue Updates
+
+- **Issue #27** has been closed. (Updated by Krishna)
+
+---
+
+## 🔄 Follow-ups
+
+- Approaching **Manoj Kumar, Rajas and Rohit** for updates.
+
+---
+
+### 👥 Team Management (Project Manager – Vedant, Amrapal)
+- Removed inactive members from the group.  
+- Only members who are active in **DevSecOps and Security** were kept.
+
+---
 </details>
