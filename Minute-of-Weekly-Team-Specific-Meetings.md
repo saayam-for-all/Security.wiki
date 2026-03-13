@@ -344,3 +344,77 @@ Weekly Security Meeting
 
 ---
 </details>
+
+
+<details>
+<summary><strong>📅 Meeting – February 27, 2026</strong></summary>
+
+## 🎯 Meeting Type
+Weekly Security Meeting
+
+### 📅 Date
+February 27, 2026  
+
+### 🎯 Meeting Leads
+- **Project Managers:** Vedant Bhatambrekar, Amrapali Milind Waghmare 
+- **Program Manager:** Krishna Madabushi   
+
+---
+
+## 👥 Attendees
+- Vedant (Project Manager)  
+- Rohit Kumar Reddy Sakam  
+- Krishna Madabushi  
+
+---
+
+## 1️⃣ Discussion Topic
+- Review of updates and work aligned with defined project phases.  
+- Focus on **Phase 1: QA Environment Preparation & Security Maturity Planning**.  
+  - Assigned to: Bharat and Rohit  
+
+---
+
+## 2️⃣ Updates
+
+### 👨‍💻 Rohit – Phase 1 (Issue #23)
+
+- Prepared and presented draft documents related to Phase 1.
+- Work linked to **Issue #23**.
+
+#### 📄 Drafts / Documents Prepared:
+- Requirements for QA – Security Measures Evaluation  
+- QA Security Checklist (In Progress)  
+  - Structured as a requirements-based checklist  
+- Two draft architecture-focused documents:
+  - AWS-specific security draft  
+  - Complete Saayam Architecture security draft  
+- Included key security measures for evaluation and implementation  
+
+---
+
+## ⚠️ Heads-up from Krishna
+
+### 📌 Issue #28
+- Rohit to prepare **penetration test (pentest) cases**.
+- These test cases must be ready before deployment in the CDN network.
+- Expected to be taken up after next week.
+
+---
+
+## 📢 PM Discussion / Action Items
+
+- Follow up with team members who:
+  - Did not attend the meeting  
+  - Have not provided updates  
+- Mention and tag concerned members in the group for accountability and status updates.
+
+---
+
+## 🚧 Action Items Summary
+
+- Rohit to continue progress on QA security checklist (Issue #23).
+- Rohit to prepare pentest cases for CDN deployment (Issue #28).
+- PM to follow up with non-attending or non-updating members.
+
+</details>
