@@ -421,7 +421,7 @@ February 27, 2026
 
 
 <details>
-<summary><strong>Security Meeting – March 27, 2026</strong></summary>
+<summary><strong>Meeting – March 27, 2026</strong></summary>
 
 ## 🎯 Meeting Type
 Weekly Security Meeting  
