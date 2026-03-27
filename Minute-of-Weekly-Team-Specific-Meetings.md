@@ -347,7 +347,7 @@ Weekly Security Meeting
 
 
 <details>
-<summary><strong>📅 Meeting – February 27, 2026</strong></summary>
+<summary><strong>Meeting – February 27, 2026</strong></summary>
 
 ## 🎯 Meeting Type
 Weekly Security Meeting
@@ -416,5 +416,86 @@ February 27, 2026
 - Rohit to continue progress on QA security checklist (Issue #23).
 - Rohit to prepare pentest cases for CDN deployment (Issue #28).
 - PM to follow up with non-attending or non-updating members.
+
+</details>
+
+
+<details>
+<summary><strong>Security Meeting – March 27, 2026</strong></summary>
+
+## 🎯 Meeting Type
+Weekly Security Meeting  
+
+---
+
+## 👥 Attendees
+- Vedant  
+- Parul Sharma  
+- Krishna Madabushi  
+- Amrapali  
+- Vijay Paul Vuppidi  
+- Bharat Gurbaxani  
+
+---
+
+## 1️⃣ Meeting Overview
+- Introduction of new team members and onboarding updates.
+- Review of active task progress across security and DevSecOps workstreams.
+- Discussion on pending testing dependencies and task ownership.
+
+---
+
+## 2️⃣ Team Updates
+
+### 👋 New Joiners – Parul & Vijay
+
+#### 👩‍💻 Parul Sharma
+- Parul joined the meeting as a new team member and gave a brief introduction.
+- Krishna walked her through the available documentation and current IDP-related work.
+- Krishna will create a new issue for Parul next week so she can begin contributing to an assigned task.
+
+#### 👨‍💻 Vijay Paul Vuppidi
+- Vijay also recently joined the team last week.
+- Krishna and Rohit walked Vijay through current tasks.
+- Vijay will support Rohit on **access control-related work**.
+- Rohit shared reference documents, which Vijay is currently reviewing.
+- Vijay was advised to go through the framework and implementation steps documented for the task.
+
+---
+
+## 3️⃣ Task Progress
+
+### 🧪 Bharat – Task #25
+- Handling **Task #25**.
+- Configuration and testing work has been completed.
+- Task has been pushed to the front-end team for validation/testing.
+- Waiting for feedback from the front-end team before closing the task.
+- Follow-up has already been done from Bharat’s side.
+- Bharat also mentioned additional DevSecOps work outside this meeting:
+  - Working on **external IDP** tasks.
+
+---
+
+### 📌 Krishna – Issue #28
+- **Issue #28** requires a new web instance for testing.
+- Waiting for the DevSecOps team to deploy a new test instance.
+- Krishna will proceed with testing once the instance is available.
+
+### 🙋 Additional Support
+- Bharat volunteered to take the task/support related work if required.
+
+---
+
+## 👥 PM / Team Management Update
+- Krishna removed inactive members from community groups.
+- This cleanup was done based on the tracking sheet shared by the PM team.
+
+---
+
+## 🚧 Action Items
+- Krishna to create a new issue for Parul next week.
+- Vijay to continue reviewing access control documentation and support Rohit.
+- Bharat to follow up with front-end team and close Task #25 after confirmation.
+- DevSecOps team to deploy new web instance for Issue #28 testing.
 
 </details>
