@@ -499,3 +499,173 @@ Weekly Security Meeting
 - DevSecOps team to deploy new web instance for Issue #28 testing.
 
 </details>
+
+<details>
+<summary><strong>Meeting – April 3, 2026</strong></summary>
+
+## 🎯 Meeting Type
+Weekly Security Meeting  
+
+---
+
+## 1️⃣ Meeting Overview
+- Discussion focused on issue status updates and progress tracking.
+- Key decision point on whether to close certain issues or continue working on them.
+- Updates shared on External IDP development and testing.
+
+---
+
+## 2️⃣ Issue Updates
+
+### 📌 Issue #22
+- Currently **in progress**.
+
+### 📌 Issue #23
+- **Submitted**.
+- Waiting for **approval/review from Krishna**.
+
+---
+
+## 3️⃣ Task Progress
+
+### 🧪 Bharat – Issue #25 (External IDP)
+
+- Working on **External IDP implementation**.
+- Development is built on top of the existing setup.
+- Testing is currently being performed using **Postman**.
+- Facing a few issues that still need to be resolved.
+
+---
+
+## 👥 DevSecOps Coordination
+- DevSecOps team involvement required for resolving pending issues and supporting progress.
+
+---
+
+## ⚠️ Key Discussion Point
+- Decision pending on:
+  - Closing the issue  
+  - OR continuing further work based on feedback and testing results  
+
+---
+
+## 🚧 Action Items
+- Krishna to review and approve **Issue #23**.
+- Bharat to resolve remaining issues in External IDP testing.
+- Team to decide on closure vs continuation of pending issues.
+- Coordinate with DevSecOps team for blockers and support.
+
+</details>
+
+<details>
+<summary><strong>Meeting – April 10, 2026</strong></summary>
+
+## 🎯 Meeting Type
+Weekly Security Meeting  
+
+---
+
+### 🎯 Meeting Leads
+- **Project Managers:** Vedant Bhatambrekar, Amrapali Milind Waghmare 
+- **Program Manager:** Krishna Madabushi   
+
+---
+
+## 👥 Attendees
+- Vedant
+- Amrapali
+- Rohit
+- Krishna
+- Vijay
+- Rashmi
+
+## 1️⃣ Meeting Overview
+- Discussion focused on vulnerability management, MFA implementation, and task prioritization.
+- Reviewed progress on existing issues and reassigned responsibilities where needed.
+- Alignment on high-priority security tasks and timelines.
+
+---
+
+## 2️⃣ Issue & Task Updates
+
+### 📌 Issue #23 – Vulnerability Task
+- Moved in the last meeting.
+- Currently **waiting for Krishna’s review** before closure.
+- Rohit has been asked to **create a report** for this task.
+
+---
+
+### 🔐 MFA (Multi-Factor Authentication) Discussion
+
+#### 👥 Krishna, Rohit & Vijay
+- Discussion on:
+  - MFA for root accounts  
+  - Over-permissive roles  
+  - Admin access controls  
+- Rohit faced an issue while setting up MFA (unable to add a device).
+- Krishna addressed the issue:
+  - Will **add required policy access** so Rohit and Vijay can proceed.
+- General discussion on enforcing MFA across the **Saayam system**.
+- Krishna will **consult Rao** regarding enforcing MFA.
+
+---
+
+## 3️⃣ Task Assignments & Collaboration
+
+### 👨‍💻 Rohit & Vijay
+- To **prioritize risks** and enable security controls accordingly.
+- Vijay:
+  - Reviewed credential reports.
+  - Will coordinate with Rohit and continue progress.
+  - Expected to potentially **close the task soon**.
+- Estimated timeline:
+  - **14 days** to complete the task.
+  - Marked as **high priority**.
+
+---
+
+### 👩‍💻 Parul
+- Was unwell and could not make progress.
+- Will **connect with Krishna** and resume work.
+
+---
+
+## 4️⃣ Krishna – Updates
+
+### 📌 Issue #28
+- Discussed with Rashmi.
+- Requires **design changes**.
+- Work to begin next week.
+- Marked as **not high priority**.
+
+### 📌 Issue #30
+- Newly created issue.
+- Krishna and Bharat will work on it.
+- Marked as **high priority**.
+- Target completion: **within 7 days**.
+
+### 🔧 Additional Updates
+- Krishna shared screen and:
+  - Walked through flowchart
+  - Explained next steps to Rohit and Vijay  
+- Will provide **Lambda access** to required members.
+
+---
+
+## 👥 Resource Update
+- Salman has left the organization.
+- His tasks will be reassigned to a new team member once onboarded.
+
+---
+
+## 🚧 Action Items
+- Krishna to review and close **Issue #23**.
+- Rohit to prepare vulnerability report.
+- Krishna to add policies for MFA setup (Rohit & Vijay).
+- Krishna to consult Rao on enforcing MFA.
+- Vijay & Rohit to prioritize risks and implement controls.
+- Krishna & Bharat to complete **Issue #30** within 7 days.
+- Resume work on Issue #28 after design alignment.
+- Reassign Salman’s tasks to new joiner.
+
+</details>
