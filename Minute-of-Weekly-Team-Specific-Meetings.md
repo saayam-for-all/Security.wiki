@@ -577,7 +577,7 @@ Weekly Security Meeting
 - Rohit
 - Krishna
 - Vijay
-- Rashmi
+- Parul
 
 ## 1️⃣ Meeting Overview
 - Discussion focused on vulnerability management, MFA implementation, and task prioritization.
