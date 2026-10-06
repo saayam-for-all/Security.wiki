@@ -43,5 +43,5 @@ Before you assign yourself a task to work on. Please go through Saayam's mission
 |----------|----------|
 | Project Manager     | Yuvraj R. Bhagat  | 
 | Project Manager   |  Shine Menda | 
-| Project Manager   | Vijay Paul Vuppidi |
+| Tech Lead   | Vijay Paul Vuppidi |
 
