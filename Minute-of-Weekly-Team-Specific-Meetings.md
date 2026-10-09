@@ -6,6 +6,33 @@ This page documents the minutes of our weekly Security Team meetings. It capture
 ---
 
 <details>
+<summary><strong>Meeting – 10/09/2026</strong></summary>
+
+### 📅 Date
+October 09, 2026  
+
+### 🎯 Meeting Leads
+- **Project Manager:** Yuvraj Bhagat 
+- **Project Manager:** Shine Menda 
+- **Tech Lead:** Vijay Paul Vuppidi  
+
+### 🧩 Meeting Type
+Weekly Security Meeting  
+
+### 👥 Attendees
+- Abhijeet Lande  
+- Amirithavarshini Gurupandian  
+- Siddhi Kelkar  
+
+## 1️⃣ Meeting Overview
+Discussion focused on current task progress, security configurations, User onboarding and offboarding, and future security initiatives.
+
+---
+
+
+</details>
+
+<details>
 <summary><strong>Meeting – 01/16/2026</strong></summary>
 
 ### 📅 Date
