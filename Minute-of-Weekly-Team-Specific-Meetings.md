@@ -6,6 +6,39 @@ This page documents the minutes of our weekly Security Team meetings. It capture
 ---
 
 <details>
+<summary><strong>Meeting – 10/30/2026</strong></summary>
+
+### 📅 Date
+October 30, 2026  
+
+### 🎯 Meeting Leads
+- **Project Manager:** Yuvraj Bhagat 
+
+### 👥 Attendees
+- Yuvraj Bhagat
+- Abhijeet Lande  
+- Amirithavarshini Gurupandian  
+- Siddhi Kelkar  
+- Parul Sharma
+
+## 1️⃣ Meeting Overview
+### Security Team – Weekly Status Update (October 30, 2026)
+
+**Issue #2 – Abhijit & Parul**
+- Security report uploaded; implementation of security control proofs is pending.
+- No blockers reported. Completion timeline TBD.
+
+**Issue #22 – Siddhi & Amiritha**
+- Identified 39 IAM users across 5 groups with Lambda admin permissions, posing potential privilege escalation risks. Also identified 10 IAM users and 4 roles with sensitive KMS/database access.
+- Removed dormant IAM accounts and identified 4 users with access keys inactive for over 90 days.
+- Awaiting confirmation regarding Kritika G's account and whether unused access keys can be safely disabled.
+
+**Overall Status:** In Progress | Security findings under review.
+
+---
+</details>
+
+<details>
 <summary><strong>Meeting – 10/09/2026</strong></summary>
 
 ### 📅 Date
@@ -13,13 +46,14 @@ October 09, 2026
 
 ### 🎯 Meeting Leads
 - **Project Manager:** Yuvraj Bhagat 
-- **Project Manager:** Shine Menda 
 - **Tech Lead:** Vijay Paul Vuppidi  
 
 ### 🧩 Meeting Type
 Weekly Security Meeting  
 
 ### 👥 Attendees
+- Yuvraj Bhagat
+- Vijay Paul Vuppidi
 - Abhijeet Lande  
 - Amirithavarshini Gurupandian  
 - Siddhi Kelkar  
