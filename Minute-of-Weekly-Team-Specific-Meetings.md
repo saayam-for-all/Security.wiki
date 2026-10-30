@@ -156,7 +156,7 @@ Make QA a structured, secure environment where every team member takes ownership
 
 </details>
 
-<details open>
+<details>
 <summary><strong>Meeting – 01/23/2026</strong></summary>
 
 ### 📅 Date
