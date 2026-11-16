@@ -42,6 +42,6 @@ Before you assign yourself a task to work on. Please go through Saayam's mission
 | Leads | Name | 
 |----------|----------|
 | Project Manager     | Yuvraj R. Bhagat  | 
-| Project Manager   |  Shine Menda | 
+| Project Manager   |  Varsha Patil | 
 | Tech Lead   | Vijay Paul Vuppidi |
 
